@@ -6,10 +6,10 @@
       "value": "test"
     },
     "retentionDays": {
-      "value": 14
+      "value": 30
     },
     "location": {
-      "value": "brazilsouth"
+      "value": "eastus"
     }
   }
 }
