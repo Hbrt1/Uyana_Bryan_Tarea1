@@ -35,7 +35,7 @@
         "name": "default",
         "properties": {
           "deleteRetentionPolicy": {
-            "days": 14,
+            "days": 30,
             "enabled": true
           }
         },
