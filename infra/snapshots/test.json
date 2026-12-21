@@ -1,0 +1,81 @@
+﻿{
+  "changes": [
+    {
+      "after": {
+        "apiVersion": "2026-09-01",
+        "id": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja",
+        "kind": "StorageV2",
+        "location": "brazilsouth",
+        "name": "ststx2ensh6bqja",
+        "properties": {
+          "allowBlobPublicAccess": false,
+          "minimumTlsVersion": "TLS1_2",
+          "supportsHttpsTrafficOnly": true
+        },
+        "resourceGroup": "rg-udla-iac-demo",
+        "sku": {
+          "name": "Standard_LRS"
+        },
+        "type": "Microsoft.Storage/storageAccounts"
+      },
+      "before": null,
+      "changeType": "Create",
+      "delta": null,
+      "deploymentId": null,
+      "extension": null,
+      "identifiers": null,
+      "resourceId": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja",
+      "symbolicName": null,
+      "unsupportedReason": null
+    },
+    {
+      "after": {
+        "apiVersion": "2026-09-01",
+        "id": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja/blobServices/default",
+        "name": "default",
+        "properties": {
+          "deleteRetentionPolicy": {
+            "days": 14,
+            "enabled": true
+          }
+        },
+        "resourceGroup": "rg-udla-iac-demo",
+        "type": "Microsoft.Storage/storageAccounts/blobServices"
+      },
+      "before": null,
+      "changeType": "Create",
+      "delta": null,
+      "deploymentId": null,
+      "extension": null,
+      "identifiers": null,
+      "resourceId": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja/blobServices/default",
+      "symbolicName": null,
+      "unsupportedReason": null
+    },
+    {
+      "after": {
+        "apiVersion": "2026-09-01",
+        "id": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja/blobServices/default/containers/private-data",
+        "name": "private-data",
+        "properties": {
+          "publicAccess": "None"
+        },
+        "resourceGroup": "rg-udla-iac-demo",
+        "type": "Microsoft.Storage/storageAccounts/blobServices/containers"
+      },
+      "before": null,
+      "changeType": "Create",
+      "delta": null,
+      "deploymentId": null,
+      "extension": null,
+      "identifiers": null,
+      "resourceId": "/subscriptions/06a65d96-3d57-46b2-a001-2b763b806433/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/ststx2ensh6bqja/blobServices/default/containers/private-data",
+      "symbolicName": null,
+      "unsupportedReason": null
+    }
+  ],
+  "diagnostics": null,
+  "error": null,
+  "potentialChanges": null,
+  "status": "Succeeded"
+}
