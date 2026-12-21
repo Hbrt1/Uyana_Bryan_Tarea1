@@ -9,10 +9,8 @@ retención sin duplicar la infraestructura:
 | dev | `parameters/dev.bicepparam` | 7 días |
 | test | `parameters/test.bicepparam` | 30 días |
 
-Ambos parámetros fijan la región `eastus`. La política de regiones de la suscripción
-actualmente no permite desplegar en East US; será necesario autorizarla para realizar
-despliegues. Los snapshots Bicep validan la configuración prevista, no la autorización
-de despliegue.
+Ambos parámetros fijan la región `brazilsouth`, permitida por la política de regiones
+de la suscripción usada para generar los snapshots.
 
 La cuenta de Storage deshabilita el acceso público a blobs, exige HTTPS y TLS 1.2.
 El contenedor `private-data` tiene `publicAccess: 'None'`. La política de eliminación
